@@ -1,0 +1,543 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Descubra recomendações, curiosidades e histórias dos melhores filmes de terror.">
+
+    <title>HORRORVERSE | Cinema de Terror</title>
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS EXTERNO -->
+    <link rel="stylesheet" href="css/style.css">
+
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header>
+
+        <div class="logo">HORRORVERSE</div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#filmes">Filmes</a>
+        </nav>
+
+    </header>
+
+
+    <!-- APRESENTAÇÃO PRINCIPAL -->
+
+    <section class="hero" id="inicio">
+
+        <div class="hero-content">
+
+            <div class="tag">
+                EXPLORE O LADO SOMBRIO DO CINEMA
+            </div>
+
+            <h1>
+                O próximo filme que vai tirar seu
+                <span>sono.</span>
+            </h1>
+
+            <p>
+                Descubra histórias perturbadoras, criaturas aterrorizantes
+                e experiências cinematográficas inesquecíveis.
+                Encontre sua próxima obsessão pelo terror.
+            </p>
+
+            <a href="#filmes" class="main-button">
+                EXPLORAR FILMES
+            </a>
+
+        </div>
+
+        <div class="scroll">⌄</div>
+
+    </section>
+
+
+    <!-- SOBRE O PROJETO -->
+
+    <section class="about" id="sobre">
+
+        <h2 class="section-title">
+            O que você encontra no HORRORVERSE?
+        </h2>
+
+        <p class="section-description">
+            Um espaço dedicado aos apaixonados pelo terror.
+            Aqui você encontra recomendações, histórias e filmes
+            para todos os níveis de coragem.
+        </p>
+
+
+        <div class="benefits">
+
+            <div class="benefit">
+
+                <div class="icon">✦</div>
+
+                <h3>Recomendações</h3>
+
+                <p>
+                    Descubra filmes selecionados para quem procura
+                    histórias assustadoras e experiências diferentes.
+                </p>
+
+            </div>
+
+
+            <div class="benefit">
+
+                <div class="icon">☠</div>
+
+                <h3>Diferentes categorias</h3>
+
+                <p>
+                    Explore terror psicológico, sobrenatural,
+                    slasher, found footage e muito mais.
+                </p>
+
+            </div>
+
+
+            <div class="benefit">
+
+                <div class="icon">★</div>
+
+                <h3>Avaliações</h3>
+
+                <p>
+                    Consulte notas e sinopses para escolher
+                    sua próxima sessão de terror.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATÁLOGO DE FILMES -->
+
+    <section class="movies" id="filmes">
+
+        <div class="movies-header">
+
+            <h2>
+                Explore o universo do <span>terror</span>
+            </h2>
+
+            <p>
+                Uma seleção de filmes para noites nada tranquilas.
+            </p>
+
+        </div>
+
+
+        <!-- FILTROS -->
+
+        <div class="filters">
+
+            <button class="filter active" data-filter="todos">
+                Todos
+            </button>
+
+            <button class="filter" data-filter="psicologico">
+                Psicológico
+            </button>
+
+            <button class="filter" data-filter="sobrenatural">
+                Sobrenatural
+            </button>
+
+            <button class="filter" data-filter="slasher">
+                Slasher
+            </button>
+
+            <button class="filter" data-filter="found">
+                Found Footage
+            </button>
+
+        </div>
+
+
+        <!-- CARDS DOS FILMES -->
+
+        <div class="movie-grid">
+
+
+            <!-- HEREDITÁRIO -->
+
+            <article class="movie-card" data-category="psicologico">
+
+                <div class="poster poster-1">
+
+                  <img src="image/hereditario.jpg" alt="">
+                    
+                </div>
+
+                <div class="movie-info">
+
+                    <span class="category">
+                        Terror psicológico
+                    </span>
+
+                    <h3>
+                        <button class="movie-title" onclick="showDetails('hereditario')">
+                            Hereditário (2018) ↗
+                        </button>
+                    </h3>
+
+                    <p>
+                        Uma família começa a descobrir segredos perturbadores
+                        após a morte de sua matriarca.
+                    </p>
+
+                    <div class="movie-footer">
+
+                        <span class="rating">★ 7.3/10</span>
+
+                        <button class="details" onclick="showDetails('hereditario')">
+                            Ver detalhes ↗
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- INVOCAÇÃO DO MAL -->
+
+            <article class="movie-card" data-category="sobrenatural">
+
+                <div class="poster poster-2">
+                    
+                    <img src="image/(2013)Invocaçãodomal1.jpg" alt="">
+                </div>
+
+                <div class="movie-info">
+
+                    <span class="category">
+                        Sobrenatural
+                    </span>
+
+                    <h3>
+                        <button class="movie-title" onclick="showDetails('invocacao')">
+                            Invocação do Mal (2013) ↗
+                        </button>
+                    </h3>
+
+                    <p>
+                        Investigadores paranormais enfrentam uma presença
+                        aterrorizante em uma casa isolada.
+                    </p>
+
+                    <div class="movie-footer">
+
+                        <span class="rating">★ 7.5/10</span>
+
+                        <button class="details" onclick="showDetails('invocacao')">
+                            Ver detalhes ↗
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- HALLOWEEN -->
+
+            <article class="movie-card" data-category="slasher">
+
+                <div class="poster poster-3">
+                    <img src="image/hallowenn.jpg" alt="">
+                </div>
+
+                <div class="movie-info">
+
+                    <span class="category">
+                        Slasher
+                    </span>
+
+                    <h3>
+                        <button class="movie-title" onclick="showDetails('halloween')">
+                            Halloween (1978) ↗
+                        </button>
+                    </h3>
+
+                    <p>
+                        Uma noite de Halloween se transforma em um pesadelo
+                        com o retorno de um assassino.
+                    </p>
+
+                    <div class="movie-footer">
+
+                        <span class="rating">★ 7.7/10</span>
+
+                        <button class="details" onclick="showDetails('halloween')">
+                            Ver detalhes ↗
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- REC -->
+
+            <article class="movie-card" data-category="found">
+
+                <div class="poster poster-4">
+                   <img src="image/rec.jpg" alt="">
+                </div>
+
+                <div class="movie-info">
+
+                    <span class="category">
+                        Found Footage
+                    </span>
+
+                    <h3>
+                        <button class="movie-title" onclick="showDetails('rec')">
+                            [REC] (2007) ↗
+                        </button>
+                    </h3>
+
+                    <p>
+                        Uma equipe de reportagem fica presa em um prédio
+                        durante um misterioso surto.
+                    </p>
+
+                    <div class="movie-footer">
+
+                        <span class="rating">★ 7.4/10</span>
+
+                        <button class="details" onclick="showDetails('rec')">
+                            Ver detalhes ↗
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- MIDSOMMAR -->
+
+            <article class="movie-card" data-category="psicologico">
+
+                <div class="poster poster-5">
+                    <img src="image/midsumer.jpg" alt="">
+                </div>
+
+                <div class="movie-info">
+
+                    <span class="category">
+                        Terror psicológico
+                    </span>
+
+                    <h3>
+                        <button class="movie-title" onclick="showDetails('midsommar')">
+                            Midsommar (2019) ↗
+                        </button>
+                    </h3>
+
+                    <p>
+                        Um grupo de amigos visita uma comunidade isolada
+                        que esconde tradições assustadoras.
+                    </p>
+
+                    <div class="movie-footer">
+
+                        <span class="rating">★ 7.1/10</span>
+
+                        <button class="details" onclick="showDetails('midsommar')">
+                            Ver detalhes ↗
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- O EXORCISTA -->
+
+            <article class="movie-card" data-category="sobrenatural">
+
+                <div class="poster poster-6">
+                    <img src="image/exocista.jpg" alt="">
+                </div>
+
+                <div class="movie-info">
+
+                    <span class="category">
+                        Sobrenatural
+                    </span>
+
+                    <h3>
+                        <button class="movie-title" onclick="showDetails('exorcista')">
+                            O Exorcista (1973) ↗
+                        </button>
+                    </h3>
+
+                    <p>
+                        Uma menina começa a apresentar comportamentos
+                        inexplicáveis e aterrorizantes.
+                    </p>
+
+                    <div class="movie-footer">
+
+                        <span class="rating">★ 8,1/10</span>
+
+                        <button class="details" onclick="showDetails('exorcista')">
+                            Ver detalhes ↗
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- O Farol -->
+
+            <article class="movie-card" data-category="psicologico">
+               
+                <div class="poster poster-7">
+                  
+                    <img src="image/𝑶 𝑭𝒂𝒓𝒐l(𝟐𝟎𝟏𝟗).jpg" alt="">
+                
+                </div>
+                
+                <div class="movie-info">
+
+                    
+                    
+
+                     <span class="category">
+                        psicologico
+                    </span>
+
+                    <h3>
+                        <button class="movie-title" onclick="showDetails('OFarol')">
+                             O Farol (2019) ↗
+                        </button>
+                    </h3>
+
+                    <p>
+                        O Farol (2019)
+
+                         Em uma ilha isolada e castigada pelo vento e pelo mar, dois homens são encarregados de cuidar de um farol 
+
+                        
+                    </p>
+
+                    <div class="movie-footer">
+
+                        <span class="rating">★ 7.3/10</span>
+
+                        <button class="details" onclick="showDetails('OFarol')">
+                            Ver detalhes ↗
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+
+            </article>
+
+
+        </div>
+
+
+        <!-- MENSAGEM PARA FILTROS VAZIOS -->
+
+        <div class="empty" id="empty">
+            Nenhum filme encontrado nesta categoria.
+        </div>
+
+    </section>
+
+
+    <!-- JANELA DE DETALHES DOS FILMES -->
+
+    <div class="modal" id="movieModal">
+
+        <div class="modal-content">
+
+            <button
+                class="close-modal"
+                onclick="closeModal()"
+                aria-label="Fechar janela">
+                &times;
+            </button>
+
+            <span class="modal-category" id="modalCategory"></span>
+
+            <h2 id="modalTitle"></h2>
+
+            <div class="modal-meta" id="modalMeta"></div>
+
+            <h3>Sinopse</h3>
+
+            <p id="modalDescription"></p>
+
+            <h3>Curiosidades</h3>
+
+            <ul id="modalFacts"></ul>
+
+        </div>
+
+    </div>
+
+
+    <!-- RODAPÉ -->
+
+    <footer>
+
+        <div class="logo">
+            HORRORVERSE
+        </div>
+
+        <p>
+            Um universo dedicado aos amantes do cinema de terror.
+            <br>
+            © 2026 HORRORVERSE. Projeto independente.
+        </p>
+
+    </footer>
+
+    <script src="css/java/script.js"></script>
+
+</body>
+
+</html>
