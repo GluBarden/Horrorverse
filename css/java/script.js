@@ -91,9 +91,32 @@ const movies = {
             "Farol construído para o filme: a equipe construiu estruturas próprias para representar o farol e a residência dos personagens.",
             "Poucos personagens: a história concentra praticamente toda a atenção nos personagens de Robert Pattinson e Willem Dafoe, tornando o isolamento ainda mais intenso."
         ]
-    }
+    },
 
-};
+    bruxaBlair: {
+        title: "A Bruxa de Blair",
+        category: "Found Footage",
+        meta: "1999 • 1h21min • Daniel Myrick e Eduardo Sánchez",
+        description: "Três estudantes de cinema viajam até Maryland para investigar a lenda da Bruxa de Blair. Ao entrarem em uma floresta isolada, começam a vivenciar acontecimentos inexplicáveis, enquanto se perdem e percebem que talvez não estejam sozinhos.",
+        facts: [
+            "O filme utiliza o formato de falso documentário.",
+            "Sua campanha de marketing ajudou a criar dúvidas sobre a veracidade dos acontecimentos.",
+            "Foi produzido com um orçamento estimado em US$ 60 mil.",
+            "Arrecadou aproximadamente US$ 248 milhões mundialmente.",
+            "Grande parte dos diálogos foi improvisada pelos atores.",
+            "O terror é construído principalmente por sons, tensão e acontecimentos fora de cena."
+        ]
+
+    },
+
+     
+
+}
+
+    
+
+
+
 
 
 // ELEMENTOS
